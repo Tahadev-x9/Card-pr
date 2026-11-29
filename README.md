@@ -18,9 +18,7 @@ Premium typography and spacing
 Fashion-focused landing page
 Smooth user experiences 
 Best and easy preference
-Better usage
-Game shame ready 
-
+best too try at work luce. 
 Responsive Design Principles
 Project Goal
 
