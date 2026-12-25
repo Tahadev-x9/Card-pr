@@ -24,16 +24,10 @@ Project Goal
 
 The purpose of this project was to practice front-end development skills by creating a professional fashion brand landing page inspired by modern luxury clothing webisitoes.. 
 
-Sponsered by claude ai...
-Smooth working of javascript...
-Product detailing...
-luxury landing pages...
-
- # copy paste
-   # Project Title
-
-Use this command to install the dependencies:
-```bash
+l . 
+2.
+3.
+.. 
 npm install my-cool-package
 ```
 
